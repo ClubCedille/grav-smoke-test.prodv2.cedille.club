@@ -1,0 +1,12 @@
+state: enabled
+email: admin@grav-smoke-test.prodv2.cedille.club
+username: admin
+fullname: admin
+title: Administrator
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+password: "YcQkAA!f&TYvD4V%L5Id"
